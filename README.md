@@ -40,7 +40,7 @@ Configurable via `struct Limits`:
 
 Methods throw `SandboxError` (codes: `input_too_large`, `invalid_name`, `invalid_limits`) for invalid configuration. `Sandbox::run` returns `RunResult`, which contains a `Status` (`ok`, `syntax_error`, `runtime_error`, `memory_limit`, `instruction_limit`, `depth_limit`, `output_limit`) and relevant output details.
 
-## Why not <best-known alternative>
+## Why not an existing alternative?
 
 Compared to raw embedding or other wrappers, this library provides limits that hold against `pcall` loops and a curated environment by default, combined with strictly typed host bindings.
 
